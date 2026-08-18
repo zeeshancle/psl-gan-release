@@ -1,0 +1,33 @@
+# Text-to-Pose (Sign-IDD) requirements
+#
+# NOTE on torch/torchtext: data.py / training.py use the legacy
+# `from torchtext import data` API (Field, Dataset, BucketIterator) directly,
+# not `torchtext.legacy`. That top-level API was moved under
+# `torchtext.legacy` in torchtext 0.9 and removed entirely in 0.12+.
+# There is no combination of a modern torch (the previous file pinned
+# torch==2.4.1) and a torchtext that still exposes this API - it has to be
+# an old, matched torch/torchtext pair. Pinned below to the last release
+# line that satisfies the code as written. Upgrading torch would require
+# migrating data.py off torchtext (out of scope of this requirements fix).
+torch==1.7.1
+torchvision==0.8.2
+torchtext==0.8.1
+
+numpy==1.21.6
+pandas==1.3.5
+scipy==1.7.3
+pyyaml==6.0.1
+matplotlib==3.5.3
+pillow==9.5.0
+tqdm==4.64.1
+einops==0.8.0
+tensorboard==2.11.2
+
+# Hard imports in preprocess_rawdata.py / generate_pose_files.py that were
+# missing from the original requirement.txt entirely.
+opencv-python==4.8.1.78
+mediapipe==0.10.9
+spacy==3.7.2
+# spaCy model used by generate_pose_files.py's preprocess_to_gloss() -
+# not a pip package, must be fetched separately:
+#   python -m spacy download en_core_web_sm

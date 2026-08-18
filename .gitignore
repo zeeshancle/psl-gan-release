@@ -10,6 +10,16 @@ categorized_results/
 *.pth
 *.pth.tar
 
+# G2P/training/ - raw videos, generated keypoints/pose files, and run outputs
+G2P/training/raw_train/
+G2P/training/raw_dev/
+G2P/training/raw_test/
+G2P/training/json/
+G2P/training/Data/
+G2P/training/Models/
+G2P/training/Configs/src_vocab.txt
+*.ckpt
+
 # Python
 __pycache__/
 *.pyc
