@@ -124,12 +124,12 @@ def calculate_metrics(gen, loader, folder):
             if os.path.isfile(gen_img_abs) and os.path.getsize(gen_img_abs) > 0:
                 categorize_image(gen_img_abs, ssim_score, psnr_score)
             else:
-                print(f"Skipping categorization — file not found or empty: {gen_img_path}")
+                print(f"Skipping categorization, file not found or empty: {gen_img_path}")
 
             total_ssim   += ssim_score
             total_psnr   += psnr_score
             num_samples  += 1
-    # Write CSV once — after the loop
+    # Write CSV once, after the loop
     if metrics_rows:
         df = pd.DataFrame(metrics_rows)
         df.to_csv(results_csv, index=False, float_format="%.4f")

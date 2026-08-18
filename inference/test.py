@@ -21,7 +21,7 @@ from PIL import Image, ImageDraw, ImageFont
 # === Import hands_ssim functions ===
 from bounding_box_full_image import calculate_hand_metrics
 
-# Device is read from config.py (DEVICE = "cpu" or "cuda") — do not override here
+# Device is read from config.py (DEVICE = "cpu" or "cuda"), do not override here
 
 
 # ==========================================
@@ -412,7 +412,7 @@ def copy_keypoints_json(frame_root: str, keypoints_root: str, output_json_root: 
 
 def extract_frame_number(filename: str) -> int:
     name = os.path.splitext(filename)[0]
-    # trailing underscore is optional — handles both
+    # trailing underscore is optional, handles both
     # w127.write_02_frame000338.png  (no suffix after digits)
     # p001233_w074.egg_03_frame000118_m.png  (suffix after digits)
     match = re.search(r'_frame(\d{6})', name)
@@ -569,7 +569,7 @@ def main():
         mean_fps  = 1000.0 / mean_lat if mean_lat > 0 else 0.0
         total_frames = len(lat_arr)
 
-        # [2026-06-30] Per-word generation time — avg frames per sign × per-frame latency
+        # [2026-06-30] Per-word generation time: avg frames per sign x per-frame latency
         # Requested by reviewer: deployment-meaningful unit is one complete sign, not one frame.
         word_frame_counts  = [m["num_samples"] for m in video_metrics if m.get("num_samples")]
         avg_frames_per_word = float(np.mean(word_frame_counts)) if word_frame_counts else 0.0

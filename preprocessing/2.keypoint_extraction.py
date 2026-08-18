@@ -54,7 +54,7 @@ else:
                 print(f" Skipping {video_name} (already processed with {len(json_files)} frames)")
                 continue
             else:
-                print(f"Incomplete JSONs for {video_name} — reprocessing...")
+                print(f"Incomplete JSONs for {video_name}, reprocessing...")
 
         os.makedirs(output_dir, exist_ok=True)
 
