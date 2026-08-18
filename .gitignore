@@ -1,0 +1,21 @@
+# Data / outputs
+data/
+results/
+saved_results/
+evaluation/
+loss_logs/
+loss_plots/
+checkpoints/
+categorized_results/
+*.pth
+*.pth.tar
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.claude/

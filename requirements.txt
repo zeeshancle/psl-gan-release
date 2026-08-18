@@ -1,0 +1,16 @@
+torch
+torchvision
+albumentations
+opencv-python
+mediapipe
+numpy
+pandas
+scikit-image
+matplotlib
+Pillow
+tqdm
+
+# Optional, used only for FLOPs/GMACs reporting in inference/test.py
+# (skipped gracefully if neither is installed)
+# torchinfo
+# thop
