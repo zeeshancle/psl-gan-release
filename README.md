@@ -25,9 +25,10 @@ commands are in [Usage Instructions](#usage-instructions).
 
 ## Dataset Information
 
-The system is trained and evaluated on a purpose-built word-level PSL video corpus
-recorded at the Center for Language Engineering (CLE). Each sample is a single video of
-one signer producing one PSL word, paired with the written form of that word.
+The system is trained and evaluated on a purpose-built word-level PSL video corpus. Each
+sample is one video clip of a signer producing a single PSL word, paired with the written
+form of that word; the naming convention the code expects (`Sister_02.mp4` against a
+`SENTENCE_NAME,SENTENCE` row of `Sister_02,Sister`) allows several recorded takes per word.
 
 <!-- FILL BEFORE RESUBMISSION: the numbers below must match the manuscript exactly. -->
 | Property | Value |
@@ -42,8 +43,8 @@ one signer producing one PSL word, paired with the written form of that word.
 
 The corpus is **not** distributed inside this git repository, both because of its size and
 because it consists of video recordings of identifiable human participants. It is
-published as a separate archived deposit with its own DOI, under the terms of the consent
-obtained from the participants.
+distributed as a separate archived deposit with its own DOI, listed under Data
+availability below, released under the terms of the consent given by the participants.
 
 ### Data format used by the code
 
