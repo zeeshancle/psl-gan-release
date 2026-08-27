@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper below."
+title: "Pakistan Sign Language Production Pipeline (Text to Pose to Video)"
+abstract: >-
+  Reference implementation of a two-stage Pakistan Sign Language production system:
+  a diffusion transformer that generates skeleton pose sequences from written words,
+  and a conditional GAN that renders photorealistic signer video from those poses.
+type: software
+license: MIT
+repository-code: "https://github.com/zeeshancle/psl-gan-release"
+keywords:
+  - sign language production
+  - Pakistan Sign Language
+  - diffusion models
+  - generative adversarial networks
+  - pose estimation
+  - low-resource languages
+
+# TODO-PEERJ: replace the entity author below with the exact individual author list,
+# in the exact order, as entered in the PeerJ submission system. This cannot be
+# corrected after article acceptance. Same applies to preferred-citation.
+authors:
+  - name: "Center for Language Engineering"
+    city: "Lahore"
+    country: "PK"
+
+preferred-citation:
+  type: article
+  title: >-
+    Advancing low-resource Pakistan sign language production with a diffusion-GAN
+    framework for word-level generation
+  # TODO-PEERJ: authors and DOI to be filled from the submission system / on publication.
+  authors:
+    - name: "Center for Language Engineering"
+  journal: "PeerJ Computer Science"
+  year: 2026

@@ -69,13 +69,18 @@ For each video, `test.py` generates frames, reconstructs a side-by-side (label v
 
 ## Citation
 
-<!-- TODO: fill in once the paper is published -->
+<!-- FILL BEFORE RESUBMISSION: author list and order must match the PeerJ submission
+     system exactly, and cannot be corrected after acceptance. Add the DOI on
+     publication. -->
+
 ```bibtex
-@article{TODO,
-  title   = {TODO},
-  author  = {TODO},
-  journal = {TODO},
-  year    = {2026}
+@article{psl_diffusion_gan_2026,
+  title   = {Advancing low-resource Pakistan sign language production with a
+             diffusion-GAN framework for word-level generation},
+  author  = {AUTHOR LIST FILL},
+  journal = {PeerJ Computer Science},
+  year    = {2026},
+  doi     = {DOI FILL}
 }
 ```
 
